@@ -1,3 +1,6 @@
+      - name: Align Java and Kotlin targets
+        run: |
+          sed -i 's/VERSION_1_8/VERSION_17/g' project/app/build.gradle
 name: Build Android APK
 
 on:
